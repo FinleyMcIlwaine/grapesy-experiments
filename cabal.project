@@ -1,0 +1,17 @@
+packages: .
+
+source-repository-package
+    type: git
+    location: https://github.com/well-typed/grapesy
+    tag: ad46e6598e2cb3cee037c0b636921af59105cdb2
+    subdir: grapesy
+
+source-repository-package
+    type: git
+    location: https://github.com/FinleyMcIlwaine/http2
+    tag: 794e11c430cad674b9ba1aad4c48603a88e0d522
+
+source-repository-package
+    type: git
+    location: https://github.com/FinleyMcIlwaine/http-semantics
+    tag: 2b19b3cfb184ec2b7b5739dd61b4b2bb7ab281ec

@@ -1,0 +1,8 @@
+cabal-version:      3.4
+name:               grapesy-experiments
+version:            0
+
+executable deadlock
+    main-is:          deadlock/Main.hs
+    build-depends:    base, grapesy, bytestring, data-default
+    default-language: GHC2021
