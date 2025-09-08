@@ -4,5 +4,6 @@ version:            0
 
 executable deadlock
     main-is:          deadlock/Main.hs
-    build-depends:    base, grapesy, bytestring, data-default
+    build-depends:    base, grapesy, bytestring, data-default, stm, async
     default-language: GHC2021
+    ghc-options: -threaded -with-rtsopts=-N
